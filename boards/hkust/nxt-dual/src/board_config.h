@@ -73,7 +73,7 @@
  */
 // #define PX4_I2C_OBDEV_SE050         0x48
 
-#define GPIO_SPL_ADDR_SET     /* PB5  */  (GPIO_OUTPUT|GPIO_PUSHPULL|GPIO_SPEED_50MHz|GPIO_OUTPUT_SET|GPIO_PORTB|GPIO_PIN5)
+#define GPIO_SPL_ADDR_SET     /* PB5  */  (GPIO_OUTPUT|GPIO_PUSHPULL|GPIO_SPEED_50MHz|GPIO_OUTPUT_SET|GPIO_PORTA|GPIO_PIN9)
 
 /*
  * ADC channels
@@ -114,7 +114,7 @@
 
 /* PWM
  */
-#define DIRECT_PWM_OUTPUT_CHANNELS   8
+#define DIRECT_PWM_OUTPUT_CHANNELS   4
 
 #define BOARD_HAS_PWM  DIRECT_PWM_OUTPUT_CHANNELS
 
@@ -142,7 +142,7 @@
 
 /* High-resolution timer */
 #define HRT_TIMER               8  /* use timer1 for the HRT */
-#define HRT_TIMER_CHANNEL       1  /* use capture/compare channel 1 */
+#define HRT_TIMER_CHANNEL       2  /* use capture/compare channel 1 */
 
 /* RC Serial port */
 #define RC_SERIAL_PORT                     "/dev/ttyS4"
@@ -228,3 +228,7 @@ extern void board_peripheral_reset(int ms);
 #endif /* __ASSEMBLY__ */
 
 __END_DECLS
+
+
+
+

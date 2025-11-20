@@ -314,6 +314,7 @@ ControlAllocator::Run()
 #endif
 
 	// Check if parameters have changed
+	// 先做参数更新，其中也会设置好机型的有效性矩阵，在解锁后不会更新。
 	if (_parameter_update_sub.updated() && !_armed) {
 		// clear update
 		parameter_update_s param_update;

@@ -387,13 +387,29 @@
 
 #define ADJ_SLEW_RATE(p) (((p) & ~GPIO_SPEED_MASK) | (GPIO_SPEED_2MHz))
 
+// #define GPIO_SPI1_MISO   GPIO_SPI1_MISO_1               /* PA6  */
+// #define GPIO_SPI1_MOSI   GPIO_SPI1_MOSI_1               /* PA7  */
+// #define GPIO_SPI1_SCK    ADJ_SLEW_RATE(GPIO_SPI1_SCK_1) /* PA5 */
+
+// #define GPIO_SPI2_MISO   GPIO_SPI2_MISO_1               /* PB14  */
+// #define GPIO_SPI2_MOSI   GPIO_SPI2_MOSI_3               /* PC3  */
+// #define GPIO_SPI2_SCK    ADJ_SLEW_RATE(GPIO_SPI2_SCK_5) /* PD3  */
+
+// #define GPIO_SPI3_MISO   GPIO_SPI3_MISO_1               /* PB4 */
+// #define GPIO_SPI3_MOSI   GPIO_SPI3_MOSI_3               /* PB2 */
+// #define GPIO_SPI3_SCK    ADJ_SLEW_RATE(GPIO_SPI3_SCK_1) /* PB3 */
+
+// #define GPIO_SPI4_MISO   GPIO_SPI4_MISO_2               /* PE5 */
+// #define GPIO_SPI4_MOSI   GPIO_SPI4_MOSI_2               /* PE6  */
+// #define GPIO_SPI4_SCK    ADJ_SLEW_RATE(GPIO_SPI4_SCK_2) /* PE2 */
+
 #define GPIO_SPI1_MISO   GPIO_SPI1_MISO_1               /* PA6  */
 #define GPIO_SPI1_MOSI   GPIO_SPI1_MOSI_1               /* PA7  */
 #define GPIO_SPI1_SCK    ADJ_SLEW_RATE(GPIO_SPI1_SCK_1) /* PA5 */
 
-#define GPIO_SPI2_MISO   GPIO_SPI2_MISO_1               /* PB14  */
-#define GPIO_SPI2_MOSI   GPIO_SPI2_MOSI_3               /* PC3  */
-#define GPIO_SPI2_SCK    ADJ_SLEW_RATE(GPIO_SPI2_SCK_5) /* PD3  */
+#define GPIO_SPI2_MISO   GPIO_SPI2_MISO_2                /* PC2  */
+#define GPIO_SPI2_MOSI   GPIO_SPI2_MOSI_2               /* PC1  */
+#define GPIO_SPI2_SCK    ADJ_SLEW_RATE(GPIO_SPI2_SCK_5) /* PD3  *///////bmi088_0
 
 #define GPIO_SPI3_MISO   GPIO_SPI3_MISO_1               /* PB4 */
 #define GPIO_SPI3_MOSI   GPIO_SPI3_MOSI_3               /* PB2 */
@@ -401,7 +417,9 @@
 
 #define GPIO_SPI4_MISO   GPIO_SPI4_MISO_2               /* PE5 */
 #define GPIO_SPI4_MOSI   GPIO_SPI4_MOSI_2               /* PE6  */
-#define GPIO_SPI4_SCK    ADJ_SLEW_RATE(GPIO_SPI4_SCK_2) /* PE2 */
+#define GPIO_SPI4_SCK    ADJ_SLEW_RATE(GPIO_SPI4_SCK_2) /* PE2 */////////bmi088_1
+
+
 
 /* I2C
  *
@@ -409,10 +427,13 @@
  *
  */
 
-#define GPIO_I2C1_SCL GPIO_I2C1_SCL_1       /* PB6  */
+// #define GPIO_I2C1_SCL GPIO_I2C1_SCL_1       /* PB6  */
+// #define GPIO_I2C1_SDA GPIO_I2C1_SDA_1       /* PB7  */
+
+#define GPIO_I2C1_SCL GPIO_I2C1_SCL_2       /* PB8  */
 #define GPIO_I2C1_SDA GPIO_I2C1_SDA_1       /* PB7  */
 
-#define GPIO_I2C1_SCL_GPIO                  (GPIO_OUTPUT | GPIO_OPENDRAIN |GPIO_SPEED_50MHz | GPIO_OUTPUT_SET | GPIO_PORTB | GPIO_PIN6)
+#define GPIO_I2C1_SCL_GPIO                  (GPIO_OUTPUT | GPIO_OPENDRAIN |GPIO_SPEED_50MHz | GPIO_OUTPUT_SET | GPIO_PORTB | GPIO_PIN8)
 #define GPIO_I2C1_SDA_GPIO                  (GPIO_OUTPUT | GPIO_OPENDRAIN |GPIO_SPEED_50MHz | GPIO_OUTPUT_SET | GPIO_PORTB | GPIO_PIN7)
 
 #define GPIO_I2C4_SCL GPIO_I2C4_SCL_1       /* PD12 */
@@ -432,12 +453,12 @@
  *      SDMMC1_CMD                         PD2
  */
 
-// #define GPIO_SDMMC1_D0   GPIO_SDMMC1_D0    /* PC8  */
-// #define GPIO_SDMMC1_D1   GPIO_SDMMC1_D1    /* PC9  */
-// #define GPIO_SDMMC1_D2   GPIO_SDMMC1_D2    /* PC10 */
-// #define GPIO_SDMMC1_D3   GPIO_SDMMC1_D3    /* PC11 */
-// #define GPIO_SDMMC1_CK   GPIO_SDMMC1_CK    /* PC12 */
-// #define GPIO_SDMMC1_CMD  GPIO_SDMMC1_CMD   /* PD2  */
+#define GPIO_SDMMC1_D0   GPIO_SDMMC1_D0    /* PC8  */
+#define GPIO_SDMMC1_D1   GPIO_SDMMC1_D1    /* PC9  */
+#define GPIO_SDMMC1_D2   GPIO_SDMMC1_D2    /* PC10 */
+#define GPIO_SDMMC1_D3   GPIO_SDMMC1_D3    /* PC11 */
+#define GPIO_SDMMC1_CK   GPIO_SDMMC1_CK    /* PC12 */
+#define GPIO_SDMMC1_CMD  GPIO_SDMMC1_CMD   /* PD2  */
 
 
 /* USB
