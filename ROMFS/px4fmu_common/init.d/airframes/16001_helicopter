@@ -68,7 +68,7 @@ param set-default PWM_MAIN_FUNC5 102
 # 在这里要增加IMU滤波的参数。
 
 # 设置不检查SD卡
-param set-default COM_ARM_SDCARD 0
+param set-default COM_ARM_SDCARD 1
 
 # 基础噪声参数（单位：m/s²）
 

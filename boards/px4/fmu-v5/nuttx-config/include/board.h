@@ -217,7 +217,7 @@
 /* Use the Falling edge of the SDIO_CLK clock to change the edge the
  * data and commands are change on
  */
-
+z
 #define STM32_SDMMC_CLKCR_EDGE STM32_SDMMC_CLKCR_NEGEDGE
 
 #define STM32_SDMMC_INIT_CLKDIV         (118 << STM32_SDMMC_CLKCR_CLKDIV_SHIFT)
